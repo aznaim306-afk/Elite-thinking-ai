@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite AI Thinker (Tesla + Einstein)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Elite AI Thinker</h1>
+        <p class="subtitle">Agent 1: Creative (Tesla) &bull; Agent 2: Logic (Einstein)</p>
+
+        <div class="control-panel">
+            <input type="password" id="apiKey" placeholder="এখানে আপনার Gemini API Key পেস্ট করুন...">
+            <div class="buttons">
+                <button id="startBtn" onclick="startThinking()">🚀 শুরু করুন</button>
+                <button id="stopBtn" onclick="stopThinking()" disabled>🛑 থামান</button>
+                <button id="saveBtn" onclick="downloadFile()">📥 ফাইল ডাউনলোড</button>
+            </div>
+        </div>
+
+        <div id="status" class="status-box">স্ট্যাটাস: প্রস্তুত...</div>
+
+        <div class="card creative-card">
+            <h3>⚡ Agent 1: Creative Visionary (টেসলা মোড)</h3>
+            <div id="agent1Box" class="content">আইডিয়া তৈরির অপেক্ষায়...</div>
+        </div>
+
+        <div class="card logic-card">
+            <h3>🔬 Agent 2: Elite Logician (আইনস্টাইন মোড)</h3>
+            <div id="agent2Box" class="content">লজিক যাচাইয়ের অপেক্ষায়...</div>
+        </div>
+
+        <div class="saved-area">
+            <h3>✅ লজিক পরীক্ষায় পাস করা আইডিয়া (<span id="count">0</span>)</h3>
+            <div id="savedContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
